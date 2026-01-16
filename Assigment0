@@ -1,0 +1,8 @@
+### Project Summary
+
+I successfully provisioned an **Ubuntu Server 24.04 LTS** virtual machine on Azure, utilizing the **Standard_B1s** size within the **East US** region.
+
+To ensure network security, I configured the **Network Security Group (NSG)** inbound rules to allow **SSH traffic (port 22)** strictly from my specific public IP address.
+
+Finally, I documented the entire configuration process in a Markdown file and pushed it to the dedicated **GitHub repository** as requested.
+
