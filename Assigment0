@@ -6,3 +6,6 @@ To ensure network security, I configured the **Network Security Group (NSG)** in
 
 Finally, I documented the entire configuration process in a Markdown file and pushed it to the dedicated **GitHub repository** as requested.
 
+
+![Ekran Goruntusu](vm1.png)
+![Ekran Goruntusu](vm2.png)
